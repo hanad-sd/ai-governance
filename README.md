@@ -6,7 +6,7 @@ and public-sector lens.
 
 ## Why this exists
 
-I'm an applied AI student in Toronto with 15+ years of experience in
+I'm an applied AI student in Toronto with 10+ years of experience in
 project coordination and operational governance. I'm building a
 portfolio of practical governance work: reading the primary sources,
 documenting what they require of an organization, and publishing the

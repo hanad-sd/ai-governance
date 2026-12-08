@@ -8,7 +8,7 @@ window.SITE = {
   name:      "Answerable",
   tagline:   "AI risk & compliance · Hanad Sahardeed",
   person:    "Hanad Sahardeed",
-  email:     "hanad.s@icloud.com",
+  email:     "hanad.sahardeed@georgebrown.ca",
   phone:     "",
   linkedin:  "https://www.linkedin.com/in/hanads/",
   address:   "Toronto, Ontario",
